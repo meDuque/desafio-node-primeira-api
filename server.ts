@@ -1,4 +1,3 @@
-// biome-ignore assist/source/organizeImports: <explanation>
 import fastify from 'fastify'
 import crypto from 'node:crypto'
 
