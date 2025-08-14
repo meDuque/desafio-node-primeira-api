@@ -37,5 +37,8 @@
     "internal-terms": false // Disable the `internal-terms` dictionary
   },
   "createReactTSXComponent.fileExtension": "tsx",
-  "createReactTSXComponent.stylesFormat": "CSS"
+  "createReactTSXComponent.stylesFormat": "CSS",
+  "[json]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  }
 }
