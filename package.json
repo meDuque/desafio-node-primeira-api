@@ -1,25 +1,20 @@
 {
-  "name": "desafio-node-primeira-api",
+  "name": "aulas",
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
   "scripts": {
-    "dev": "node --watch server.js",
-    "format": "npx @biomejs/biome format --write",
-    "lint": "npx @biomejs/biome lint --write",
-    "check": "npx @biomejs/biome check --write"
+    "dev": "node --watch server.ts"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "commonjs",
   "dependencies": {
-    "fastify": "^5.5.0",
-    "pino-pretty": "^13.1.1"
+    "fastify": "5.5.0",
+    "pino-pretty": "13.1.1"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.2.0",
-    "@types/node": "^24.2.1",
-    "typescript": "^5.9.2"
+    "@types/node": "24.2.1",
+    "typescript": "5.9.2"
   }
 }

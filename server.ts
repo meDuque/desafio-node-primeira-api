@@ -39,7 +39,7 @@ server.get('/courses/:id', (request, reply) => {
 
   return reply.status(404).send()
 })
-
+ 
 server.post('/courses', (request, reply) => {
   type Body = {
     title: string
@@ -60,5 +60,5 @@ server.post('/courses', (request, reply) => {
 })
 
 server.listen({ port: 3333 }).then(() => {
-  console.log('🚀 HTTP server running!')
+  console.log('HTTP server running!')
 })
