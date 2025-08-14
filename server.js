@@ -10,11 +10,15 @@ const courses = [
 ];
 
 server.get("/courses", () => {
-  return courses;
+  return { courses };
 });
 
-server.post("/courses", () => {
-  return courses.push({ id: crypto.randomUUID, title: "New Course" });
+server.post("/courses", (request, reply) => {
+  const courseId = crypto.randomUUID();
+
+  courses.push({ id: courseId, title: "New Course" });
+
+  return reply.status(201).send({ courseId });
 });
 
 server.listen({ port: 3333 }).then(() => {
