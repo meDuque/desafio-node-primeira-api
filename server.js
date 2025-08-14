@@ -32,7 +32,7 @@ server.post("/courses", (request, reply) => {
     return reply.code(400).send({ message: "Title is required" });
   }
 
-  courses.push({ id: courseId, title: "New Course" });
+  courses.push({ id: courseId, title: courseTitle });
 
   return reply.status(201).send({ courseId });
 });
