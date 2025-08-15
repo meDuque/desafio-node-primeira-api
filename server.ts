@@ -31,6 +31,9 @@ if (process.env.NODE_ENV === 'development') {
   
   server.register(scalarAPIReference, {
     routePrefix: '/docs',
+    configuration:{
+      theme: 'kepler',
+    }
   })
 }
 

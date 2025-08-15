@@ -15,7 +15,10 @@
   "editor.codeActionsOnSave": {
     "source.organizeImports": "always"
   },
-  "editor.rulers": [80, 120],
+  "editor.rulers": [
+    80,
+    120
+  ],
   "files.eol": "\n",
   /** Extentions */
   "[prisma]": {},
@@ -23,7 +26,10 @@
   "[javascript]": {},
   "[tailwindcss]": {
     "tailwindCSS.experimental.classRegex": [
-      ["clsx\\(([^)]*)\\)", "(?:'|\"|`)([^']*)(?:'|\"|`)"]
+      [
+        "clsx\\(([^)]*)\\)",
+        "(?:'|\"|`)([^']*)(?:'|\"|`)"
+      ]
     ]
   },
   "cSpell.customDictionaries": {
@@ -40,5 +46,6 @@
   "createReactTSXComponent.stylesFormat": "CSS",
   "[json]": {
     "editor.defaultFormatter": "esbenp.prettier-vscode"
-  }
+  },
+  "codium.codeCompletion.enable": true
 }
