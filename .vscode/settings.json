@@ -22,7 +22,9 @@
   "files.eol": "\n",
   /** Extentions */
   "[prisma]": {},
-  "[typescript]": {},
+  "[typescript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
   "[javascript]": {},
   "[tailwindcss]": {
     "tailwindCSS.experimental.classRegex": [
